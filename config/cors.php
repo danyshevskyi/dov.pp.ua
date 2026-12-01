@@ -28,7 +28,8 @@ return [
         'https://web-analytics.pp.ua',
         'https://miles.pp.ua',
         'https://english-cards.pp.ua',
-        'https://web-analytics.pp.ua'
+        'https://web-analytics.pp.ua',
+        'https://e-auto.pp.ua'
     ],
 
     'allowed_origins_patterns' => [],
